@@ -1,0 +1,708 @@
+{
+  "fanout_audit": {
+    "raw_delivered_orders": 25000,
+    "naive_cartesian_rows": 38150,
+    "naive_inflated_gmv": 3470191.42,
+    "naive_inflated_payments": 6069735.59,
+    "clean_orders": 25000,
+    "clean_gmv": 2952603.53,
+    "clean_payment_total": 3925063.49,
+    "gmv_fanout_inflation_pct": 17.53
+  },
+  "stage_p90_bottlenecks": [
+    {
+      "stage": "1. Payment Approval (hrs)",
+      "p50_value": 2.2,
+      "p90_value": 7.43,
+      "mean_value": 3.2
+    },
+    {
+      "stage": "2. Seller Handover (hrs)",
+      "p50_value": 20.05,
+      "p90_value": 60.88,
+      "mean_value": 28.74
+    },
+    {
+      "stage": "3. Carrier Transit (hrs)",
+      "p50_value": 137.04,
+      "p90_value": 334.08,
+      "mean_value": 171.61
+    }
+  ],
+  "rating_repeat_elasticity": [
+    {
+      "sla_status": "Early/On-Time",
+      "bucket_order": 1,
+      "orders": 15716,
+      "share_pct": 62.86,
+      "avg_review_score": 4.345,
+      "repeat_90d_pct": 11.12,
+      "avg_handover_hrs": 22.7,
+      "avg_transit_days": 4.44
+    },
+    {
+      "sla_status": "1-2 Days Late",
+      "bucket_order": 2,
+      "orders": 3692,
+      "share_pct": 14.77,
+      "avg_review_score": 3.371,
+      "repeat_90d_pct": 7.53,
+      "avg_handover_hrs": 35.24,
+      "avg_transit_days": 7.95
+    },
+    {
+      "sla_status": "3-5 Days Late",
+      "bucket_order": 3,
+      "orders": 2940,
+      "share_pct": 11.76,
+      "avg_review_score": 2.347,
+      "repeat_90d_pct": 3.64,
+      "avg_handover_hrs": 40.03,
+      "avg_transit_days": 10.75
+    },
+    {
+      "sla_status": ">5 Days Late",
+      "bucket_order": 4,
+      "orders": 2652,
+      "share_pct": 10.61,
+      "avg_review_score": 1.761,
+      "repeat_90d_pct": 1.4,
+      "avg_handover_hrs": 42.99,
+      "avg_transit_days": 18.11
+    }
+  ],
+  "top_corridors": [
+    {
+      "corridor": "RS -> PA",
+      "seller_state": "RS",
+      "customer_state": "PA",
+      "orders": 90,
+      "p90_transit_days": 26.23,
+      "late_rate_pct": 60.0,
+      "avg_review_score": 2.81
+    },
+    {
+      "corridor": "RJ -> AM",
+      "seller_state": "RJ",
+      "customer_state": "AM",
+      "orders": 100,
+      "p90_transit_days": 28.48,
+      "late_rate_pct": 59.0,
+      "avg_review_score": 3.23
+    },
+    {
+      "corridor": "PR -> PA",
+      "seller_state": "PR",
+      "customer_state": "PA",
+      "orders": 243,
+      "p90_transit_days": 24.99,
+      "late_rate_pct": 58.44,
+      "avg_review_score": 2.97
+    },
+    {
+      "corridor": "RS -> AM",
+      "seller_state": "RS",
+      "customer_state": "AM",
+      "orders": 73,
+      "p90_transit_days": 25.02,
+      "late_rate_pct": 57.53,
+      "avg_review_score": 3.34
+    },
+    {
+      "corridor": "SP -> PA",
+      "seller_state": "SP",
+      "customer_state": "PA",
+      "orders": 742,
+      "p90_transit_days": 26.88,
+      "late_rate_pct": 56.74,
+      "avg_review_score": 3.14
+    },
+    {
+      "corridor": "RJ -> BA",
+      "seller_state": "RJ",
+      "customer_state": "BA",
+      "orders": 130,
+      "p90_transit_days": 18.17,
+      "late_rate_pct": 56.15,
+      "avg_review_score": 3.21
+    },
+    {
+      "corridor": "SC -> CE",
+      "seller_state": "SC",
+      "customer_state": "CE",
+      "orders": 117,
+      "p90_transit_days": 16.19,
+      "late_rate_pct": 54.7,
+      "avg_review_score": 3.38
+    },
+    {
+      "corridor": "SP -> AM",
+      "seller_state": "SP",
+      "customer_state": "AM",
+      "orders": 595,
+      "p90_transit_days": 24.56,
+      "late_rate_pct": 54.62,
+      "avg_review_score": 3.23
+    },
+    {
+      "corridor": "PR -> AM",
+      "seller_state": "PR",
+      "customer_state": "AM",
+      "orders": 175,
+      "p90_transit_days": 27.1,
+      "late_rate_pct": 53.71,
+      "avg_review_score": 3.07
+    },
+    {
+      "corridor": "MG -> PA",
+      "seller_state": "MG",
+      "customer_state": "PA",
+      "orders": 244,
+      "p90_transit_days": 24.66,
+      "late_rate_pct": 53.69,
+      "avg_review_score": 3.19
+    },
+    {
+      "corridor": "SC -> PA",
+      "seller_state": "SC",
+      "customer_state": "PA",
+      "orders": 118,
+      "p90_transit_days": 24.08,
+      "late_rate_pct": 53.39,
+      "avg_review_score": 3.18
+    },
+    {
+      "corridor": "MG -> AM",
+      "seller_state": "MG",
+      "customer_state": "AM",
+      "orders": 180,
+      "p90_transit_days": 23.5,
+      "late_rate_pct": 52.22,
+      "avg_review_score": 3.22
+    },
+    {
+      "corridor": "RS -> PE",
+      "seller_state": "RS",
+      "customer_state": "PE",
+      "orders": 89,
+      "p90_transit_days": 17.02,
+      "late_rate_pct": 51.69,
+      "avg_review_score": 3.31
+    },
+    {
+      "corridor": "PR -> CE",
+      "seller_state": "PR",
+      "customer_state": "CE",
+      "orders": 181,
+      "p90_transit_days": 16.88,
+      "late_rate_pct": 50.83,
+      "avg_review_score": 3.31
+    },
+    {
+      "corridor": "SC -> AM",
+      "seller_state": "SC",
+      "customer_state": "AM",
+      "orders": 87,
+      "p90_transit_days": 25.89,
+      "late_rate_pct": 49.43,
+      "avg_review_score": 3.37
+    },
+    {
+      "corridor": "SC -> PE",
+      "seller_state": "SC",
+      "customer_state": "PE",
+      "orders": 91,
+      "p90_transit_days": 16.46,
+      "late_rate_pct": 48.35,
+      "avg_review_score": 3.55
+    },
+    {
+      "corridor": "RJ -> PA",
+      "seller_state": "RJ",
+      "customer_state": "PA",
+      "orders": 137,
+      "p90_transit_days": 23.71,
+      "late_rate_pct": 48.18,
+      "avg_review_score": 3.3
+    },
+    {
+      "corridor": "MG -> PE",
+      "seller_state": "MG",
+      "customer_state": "PE",
+      "orders": 189,
+      "p90_transit_days": 17.44,
+      "late_rate_pct": 46.56,
+      "avg_review_score": 3.48
+    },
+    {
+      "corridor": "RS -> CE",
+      "seller_state": "RS",
+      "customer_state": "CE",
+      "orders": 72,
+      "p90_transit_days": 16.69,
+      "late_rate_pct": 45.83,
+      "avg_review_score": 3.6
+    },
+    {
+      "corridor": "SP -> PE",
+      "seller_state": "SP",
+      "customer_state": "PE",
+      "orders": 590,
+      "p90_transit_days": 15.34,
+      "late_rate_pct": 45.76,
+      "avg_review_score": 3.49
+    }
+  ],
+  "bottom_10_sellers": [
+    {
+      "seller_id": "SEL-1150",
+      "seller_city": "Hub_10",
+      "seller_state": "SP",
+      "total_orders": 41,
+      "p90_handover_hrs": 179.82,
+      "on_time_pct": 29.27,
+      "avg_review_score": 3.49,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1024",
+      "seller_city": "Hub_24",
+      "seller_state": "SP",
+      "total_orders": 50,
+      "p90_handover_hrs": 169.62,
+      "on_time_pct": 34.0,
+      "avg_review_score": 3.34,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1376",
+      "seller_city": "Hub_26",
+      "seller_state": "SP",
+      "total_orders": 41,
+      "p90_handover_hrs": 165.42,
+      "on_time_pct": 36.59,
+      "avg_review_score": 3.0,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1223",
+      "seller_city": "Hub_13",
+      "seller_state": "SP",
+      "total_orders": 47,
+      "p90_handover_hrs": 162.48,
+      "on_time_pct": 31.91,
+      "avg_review_score": 3.06,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1169",
+      "seller_city": "Hub_29",
+      "seller_state": "SC",
+      "total_orders": 37,
+      "p90_handover_hrs": 161.15,
+      "on_time_pct": 35.14,
+      "avg_review_score": 3.0,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1146",
+      "seller_city": "Hub_6",
+      "seller_state": "RS",
+      "total_orders": 47,
+      "p90_handover_hrs": 156.89,
+      "on_time_pct": 25.53,
+      "avg_review_score": 2.77,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1156",
+      "seller_city": "Hub_16",
+      "seller_state": "PR",
+      "total_orders": 49,
+      "p90_handover_hrs": 155.87,
+      "on_time_pct": 34.69,
+      "avg_review_score": 2.84,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1128",
+      "seller_city": "Hub_23",
+      "seller_state": "SP",
+      "total_orders": 65,
+      "p90_handover_hrs": 150.08,
+      "on_time_pct": 35.38,
+      "avg_review_score": 3.22,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1330",
+      "seller_city": "Hub_15",
+      "seller_state": "PR",
+      "total_orders": 55,
+      "p90_handover_hrs": 149.98,
+      "on_time_pct": 32.73,
+      "avg_review_score": 3.11,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1207",
+      "seller_city": "Hub_32",
+      "seller_state": "SP",
+      "total_orders": 49,
+      "p90_handover_hrs": 149.27,
+      "on_time_pct": 42.86,
+      "avg_review_score": 3.33,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1281",
+      "seller_city": "Hub_1",
+      "seller_state": "MG",
+      "total_orders": 59,
+      "p90_handover_hrs": 148.66,
+      "on_time_pct": 30.51,
+      "avg_review_score": 3.08,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1032",
+      "seller_city": "Hub_32",
+      "seller_state": "PR",
+      "total_orders": 61,
+      "p90_handover_hrs": 148.58,
+      "on_time_pct": 26.23,
+      "avg_review_score": 2.85,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1421",
+      "seller_city": "Hub_1",
+      "seller_state": "SP",
+      "total_orders": 52,
+      "p90_handover_hrs": 148.1,
+      "on_time_pct": 38.46,
+      "avg_review_score": 3.1,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1418",
+      "seller_city": "Hub_33",
+      "seller_state": "MG",
+      "total_orders": 47,
+      "p90_handover_hrs": 144.42,
+      "on_time_pct": 53.19,
+      "avg_review_score": 3.47,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1123",
+      "seller_city": "Hub_18",
+      "seller_state": "SP",
+      "total_orders": 51,
+      "p90_handover_hrs": 144.37,
+      "on_time_pct": 37.25,
+      "avg_review_score": 3.18,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1276",
+      "seller_city": "Hub_31",
+      "seller_state": "SP",
+      "total_orders": 53,
+      "p90_handover_hrs": 143.95,
+      "on_time_pct": 32.08,
+      "avg_review_score": 3.21,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1213",
+      "seller_city": "Hub_3",
+      "seller_state": "SP",
+      "total_orders": 58,
+      "p90_handover_hrs": 143.74,
+      "on_time_pct": 39.66,
+      "avg_review_score": 3.12,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1357",
+      "seller_city": "Hub_7",
+      "seller_state": "RJ",
+      "total_orders": 57,
+      "p90_handover_hrs": 143.37,
+      "on_time_pct": 47.37,
+      "avg_review_score": 3.39,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1301",
+      "seller_city": "Hub_21",
+      "seller_state": "PR",
+      "total_orders": 57,
+      "p90_handover_hrs": 143.1,
+      "on_time_pct": 28.07,
+      "avg_review_score": 2.96,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1073",
+      "seller_city": "Hub_3",
+      "seller_state": "MG",
+      "total_orders": 46,
+      "p90_handover_hrs": 143.05,
+      "on_time_pct": 30.43,
+      "avg_review_score": 2.98,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1394",
+      "seller_city": "Hub_9",
+      "seller_state": "MG",
+      "total_orders": 48,
+      "p90_handover_hrs": 142.05,
+      "on_time_pct": 31.25,
+      "avg_review_score": 2.9,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1036",
+      "seller_city": "Hub_1",
+      "seller_state": "MG",
+      "total_orders": 54,
+      "p90_handover_hrs": 141.25,
+      "on_time_pct": 31.48,
+      "avg_review_score": 2.98,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1183",
+      "seller_city": "Hub_8",
+      "seller_state": "SP",
+      "total_orders": 58,
+      "p90_handover_hrs": 141.08,
+      "on_time_pct": 31.03,
+      "avg_review_score": 3.45,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1416",
+      "seller_city": "Hub_31",
+      "seller_state": "SC",
+      "total_orders": 54,
+      "p90_handover_hrs": 141.06,
+      "on_time_pct": 35.19,
+      "avg_review_score": 3.3,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1267",
+      "seller_city": "Hub_22",
+      "seller_state": "SP",
+      "total_orders": 45,
+      "p90_handover_hrs": 140.82,
+      "on_time_pct": 44.44,
+      "avg_review_score": 3.64,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1221",
+      "seller_city": "Hub_11",
+      "seller_state": "SP",
+      "total_orders": 63,
+      "p90_handover_hrs": 137.92,
+      "on_time_pct": 38.1,
+      "avg_review_score": 3.21,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1132",
+      "seller_city": "Hub_27",
+      "seller_state": "MG",
+      "total_orders": 62,
+      "p90_handover_hrs": 137.49,
+      "on_time_pct": 41.94,
+      "avg_review_score": 3.42,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1244",
+      "seller_city": "Hub_34",
+      "seller_state": "SP",
+      "total_orders": 68,
+      "p90_handover_hrs": 136.84,
+      "on_time_pct": 36.76,
+      "avg_review_score": 3.49,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1374",
+      "seller_city": "Hub_24",
+      "seller_state": "SP",
+      "total_orders": 46,
+      "p90_handover_hrs": 136.56,
+      "on_time_pct": 43.48,
+      "avg_review_score": 3.26,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1411",
+      "seller_city": "Hub_26",
+      "seller_state": "SP",
+      "total_orders": 65,
+      "p90_handover_hrs": 136.38,
+      "on_time_pct": 43.08,
+      "avg_review_score": 3.06,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1084",
+      "seller_city": "Hub_14",
+      "seller_state": "PR",
+      "total_orders": 54,
+      "p90_handover_hrs": 135.93,
+      "on_time_pct": 29.63,
+      "avg_review_score": 2.98,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1115",
+      "seller_city": "Hub_10",
+      "seller_state": "SP",
+      "total_orders": 55,
+      "p90_handover_hrs": 134.73,
+      "on_time_pct": 38.18,
+      "avg_review_score": 3.31,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1383",
+      "seller_city": "Hub_33",
+      "seller_state": "SP",
+      "total_orders": 55,
+      "p90_handover_hrs": 134.15,
+      "on_time_pct": 36.36,
+      "avg_review_score": 2.89,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1407",
+      "seller_city": "Hub_22",
+      "seller_state": "SP",
+      "total_orders": 64,
+      "p90_handover_hrs": 133.31,
+      "on_time_pct": 34.38,
+      "avg_review_score": 3.31,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1315",
+      "seller_city": "Hub_0",
+      "seller_state": "RS",
+      "total_orders": 61,
+      "p90_handover_hrs": 133.12,
+      "on_time_pct": 36.07,
+      "avg_review_score": 3.33,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1020",
+      "seller_city": "Hub_20",
+      "seller_state": "SP",
+      "total_orders": 61,
+      "p90_handover_hrs": 132.83,
+      "on_time_pct": 39.34,
+      "avg_review_score": 2.98,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1155",
+      "seller_city": "Hub_15",
+      "seller_state": "SP",
+      "total_orders": 51,
+      "p90_handover_hrs": 131.53,
+      "on_time_pct": 21.57,
+      "avg_review_score": 3.16,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1224",
+      "seller_city": "Hub_14",
+      "seller_state": "SC",
+      "total_orders": 60,
+      "p90_handover_hrs": 131.2,
+      "on_time_pct": 36.67,
+      "avg_review_score": 3.28,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1241",
+      "seller_city": "Hub_31",
+      "seller_state": "MG",
+      "total_orders": 55,
+      "p90_handover_hrs": 131.09,
+      "on_time_pct": 41.82,
+      "avg_review_score": 3.33,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1003",
+      "seller_city": "Hub_3",
+      "seller_state": "SP",
+      "total_orders": 55,
+      "p90_handover_hrs": 131.04,
+      "on_time_pct": 40.0,
+      "avg_review_score": 3.53,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1297",
+      "seller_city": "Hub_17",
+      "seller_state": "SP",
+      "total_orders": 56,
+      "p90_handover_hrs": 129.3,
+      "on_time_pct": 30.36,
+      "avg_review_score": 3.11,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1272",
+      "seller_city": "Hub_27",
+      "seller_state": "SP",
+      "total_orders": 47,
+      "p90_handover_hrs": 128.23,
+      "on_time_pct": 40.43,
+      "avg_review_score": 3.04,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1160",
+      "seller_city": "Hub_20",
+      "seller_state": "SP",
+      "total_orders": 53,
+      "p90_handover_hrs": 128.13,
+      "on_time_pct": 37.74,
+      "avg_review_score": 2.98,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1333",
+      "seller_city": "Hub_18",
+      "seller_state": "SP",
+      "total_orders": 48,
+      "p90_handover_hrs": 128.0,
+      "on_time_pct": 39.58,
+      "avg_review_score": 3.15,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    },
+    {
+      "seller_id": "SEL-1061",
+      "seller_city": "Hub_26",
+      "seller_state": "SP",
+      "total_orders": 55,
+      "p90_handover_hrs": 127.0,
+      "on_time_pct": 41.82,
+      "avg_review_score": 3.58,
+      "sla_tier": "BOTTOM_10_PCT_SLA"
+    }
+  ]
+}
