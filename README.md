@@ -6,6 +6,8 @@
 ![Power BI](https://img.shields.io/badge/BI-Power%20BI%20Desktop-F2C811)
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B)
 
+**Live Streamlit App:** [https://pritampalit-official-delivery-sla-bottleneck-engine-app-qdguko.streamlit.app/](https://pritampalit-official-delivery-sla-bottleneck-engine-app-qdguko.streamlit.app/)
+
 An end-to-end SQL warehouse and operations analytics engine modeled on the 8-table **Olist Brazilian E-Commerce** relational schema (`orders`, `order_items`, `order_payments`, `order_reviews`, `customers`, `sellers`, `products`, `geolocation`). The pipeline eliminates multi-table Cartesian fan-out traps via pre-aggregation, decomposes order fulfillment into three operational SLA stages, and quantifies the causal impact of late deliveries on customer review scores and 90-day repeat purchase retention.
 
 > **Dataset Provenance & Reproducibility:** The engine automatically ingests all 8 official Kaggle Olist CSV files when placed in `data/raw/`. Because the full 8-table raw CSV bundle (`99,441` orders) is not tracked in git, the default build deterministically generates a schema-identical **25,000-order offline dataset (`seed=42`)** so every SQL mart, pytest assertion, chart, and dashboard runs end-to-end out of the box.
